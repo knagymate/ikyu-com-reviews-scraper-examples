@@ -1,0 +1,10 @@
+{
+  "startUrls": [
+    {
+      "url": "https://www.ikyu.com/00000203/"
+    }
+  ],
+  "siteFilter": "YAHOO_TRAVEL",
+  "sortBy": "NEW",
+  "maxReviewsPerHotel": 50
+}
